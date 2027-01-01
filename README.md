@@ -10,6 +10,7 @@ The project provides source code for preprocessing, training, evaluation, video 
 - [Model Coverage](#model-coverage)
 - [Repository Layout](#repository-layout)
 - [Environment](#environment)
+- [Dataset Resources](#dataset-resources)
 - [Raw Dataset Layout](#raw-dataset-layout)
 - [Preprocessing](#preprocessing)
 - [Training](#training)
@@ -89,6 +90,15 @@ Hardware inspection:
 ```bash
 python -m tracknet.tools.hardware
 ```
+
+## Dataset Resources
+
+The shared dataset files are available in these Google Drive folders:
+
+- [Dataset folder 1](https://drive.google.com/drive/folders/1tYhqd8fayZVxdyW0mC3uyiMP5QaVpkyY?usp=sharing)
+- [Dataset folder 2](https://drive.google.com/drive/folders/1WgbhP5SX_CiTp75rGvHOqpxshvckBKkW?usp=sharing)
+
+After downloading the raw dataset, place it under `dataset/raw/` using the layout below. This directory is local and ignored by Git.
 
 ## Raw Dataset Layout
 
