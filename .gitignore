@@ -1,0 +1,4 @@
+outputs/
+checkpoints/
+*.pt
+*.mp4

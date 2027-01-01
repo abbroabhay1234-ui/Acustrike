@@ -1,0 +1,18 @@
+inference:
+  video_path: dataset/raw/inference/p.mp4
+  checkpoint_path: outputs/train/baseball_v3_tracker_20260919_211735/checkpoints/last.pt
+  model:
+    version: v3
+    sequence_length: 8
+  output_csv: outputs/predict/p_predictions.csv
+  output_video: outputs/predict/p_overlay.mp4
+  target_width: 512
+  target_height: 288
+  sequence_length: 8
+  threshold: 0.35
+  batch_size: 4
+  device: auto
+  frame_index_base: 0
+  trail_length: 12
+  progress: true
+  verbose: true

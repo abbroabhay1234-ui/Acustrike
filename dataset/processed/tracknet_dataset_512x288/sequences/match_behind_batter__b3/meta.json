@@ -1,0 +1,28 @@
+{
+  "annotation_path": "dataset\\raw\\match_behind_batter\\csv\\b3_ball.csv",
+  "background_key": "match_behind_batter",
+  "domain": "default",
+  "fps": 30.0,
+  "match_name": "match_behind_batter",
+  "processed_frame_count": 78,
+  "public_match_name": "match_behind_batter",
+  "raw_height": 1080,
+  "raw_width": 1920,
+  "reported_frame_count": 78,
+  "sequence_id": "match_behind_batter__b3",
+  "sequence_name": "b3",
+  "target_height": 288,
+  "target_width": 512,
+  "transform": {
+    "original_height": 1080,
+    "original_width": 1920,
+    "pad_x": 0,
+    "pad_y": 0,
+    "resized_height": 288,
+    "resized_width": 512,
+    "scale": 0.26666666666666666,
+    "target_height": 288,
+    "target_width": 512
+  },
+  "video_path": "dataset\\raw\\match_behind_batter\\video\\b3.mp4"
+}

@@ -1,0 +1,137 @@
+{
+  "b1": {
+    "box": [
+      295,
+      1020,
+      425,
+      1240
+    ],
+    "crossing_pt": [
+      353,
+      1093
+    ],
+    "speed_kmh": 79.5,
+    "flight_time_ms": 333.0,
+    "view_name": "Behind Batter",
+    "release_frame": 68,
+    "plate_frame": 86,
+    "perspective": "behind_batter"
+  },
+  "b7": {
+    "box": [
+      925,
+      485,
+      985,
+      555
+    ],
+    "crossing_pt": [
+      946,
+      514
+    ],
+    "speed_kmh": 33.5,
+    "flight_time_ms": 267.0,
+    "view_name": "Behind Pitcher",
+    "release_frame": 32,
+    "plate_frame": 42,
+    "perspective": "behind_pitcher"
+  },
+  "p": {
+    "box": [
+      2445,
+      1170,
+      2619,
+      1355
+    ],
+    "crossing_pt": [
+      2490,
+      998
+    ],
+    "speed_kmh": 86.5,
+    "flight_time_ms": 484.0,
+    "view_name": "Behind Pitcher",
+    "release_frame": 10,
+    "plate_frame": 33,
+    "perspective": "behind_pitcher",
+    "key": "p"
+  },
+  "a1": {
+    "box": [
+      1037,
+      1858,
+      1123,
+      1984
+    ],
+    "crossing_pt": [
+      1146,
+      1849
+    ],
+    "speed_kmh": 82.6,
+    "flight_time_ms": 600.0,
+    "view_name": "Behind Pitcher",
+    "release_frame": 44,
+    "plate_frame": 80,
+    "perspective": "behind_pitcher",
+    "key": "a1",
+    "pitch_type": "Slider"
+  },
+  "a2": {
+    "box": [
+      1037,
+      1858,
+      1123,
+      1984
+    ],
+    "crossing_pt": [
+      1087,
+      1830
+    ],
+    "speed_kmh": 75.3,
+    "flight_time_ms": 833.0,
+    "view_name": "Behind Pitcher",
+    "release_frame": 43,
+    "plate_frame": 93,
+    "perspective": "behind_pitcher",
+    "key": "a2",
+    "pitch_type": "Cutter"
+  },
+  "a3": {
+    "box": [
+      1037,
+      1858,
+      1123,
+      1984
+    ],
+    "crossing_pt": [
+      1165,
+      1827
+    ],
+    "speed_kmh": 73.1,
+    "flight_time_ms": 900.0,
+    "view_name": "Behind Pitcher",
+    "release_frame": 46,
+    "plate_frame": 100,
+    "perspective": "behind_pitcher",
+    "key": "a3",
+    "pitch_type": "Cutter"
+  },
+  "a11": {
+    "box": [
+      375,
+      930,
+      445,
+      1025
+    ],
+    "crossing_pt": [
+      411,
+      987
+    ],
+    "speed_kmh": 69.2,
+    "flight_time_ms": 959.0,
+    "view_name": "Behind Pitcher",
+    "release_frame": 239,
+    "plate_frame": 354,
+    "perspective": "behind_pitcher",
+    "key": "a11",
+    "pitch_type": "Fastball"
+  }
+}

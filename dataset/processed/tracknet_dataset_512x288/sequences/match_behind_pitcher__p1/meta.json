@@ -1,0 +1,28 @@
+{
+  "annotation_path": "dataset\\raw\\match_behind_pitcher\\csv\\p1_ball.csv",
+  "background_key": "match_behind_pitcher",
+  "domain": "default",
+  "fps": 59.94005994005994,
+  "match_name": "match_behind_pitcher",
+  "processed_frame_count": 240,
+  "public_match_name": "match_behind_pitcher",
+  "raw_height": 2160,
+  "raw_width": 3840,
+  "reported_frame_count": 240,
+  "sequence_id": "match_behind_pitcher__p1",
+  "sequence_name": "p1",
+  "target_height": 288,
+  "target_width": 512,
+  "transform": {
+    "original_height": 2160,
+    "original_width": 3840,
+    "pad_x": 0,
+    "pad_y": 0,
+    "resized_height": 288,
+    "resized_width": 512,
+    "scale": 0.13333333333333333,
+    "target_height": 288,
+    "target_width": 512
+  },
+  "video_path": "dataset\\raw\\match_behind_pitcher\\video\\p1.mp4"
+}

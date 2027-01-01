@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: tracknet-series-industrial
+Version: 0.1.0
+Summary: Industrial PyTorch implementation of TrackNet V1-V5 family
+Requires-Python: >=3.10
