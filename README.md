@@ -1,6 +1,6 @@
-# TrackNet Baseball: Trajectory & Pitch Analysis
+# Acustrike: Baseball Trajectory & Pitch Analysis
 
-A PyTorch and computer-vision pipeline for detecting baseballs in video, extracting frame-by-frame trajectories, estimating pitch speed, and rendering annotated MP4 overlays. The repository includes TrackNet V1-V5 model implementations alongside baseball-focused preprocessing, inference, speed-analysis, and visualization utilities.
+Acustrike is a PyTorch and computer-vision pipeline for detecting baseballs in video, extracting frame-by-frame trajectories, estimating pitch speed, and rendering annotated MP4 overlays. It includes V1-V5 model implementations alongside baseball-focused preprocessing, inference, speed-analysis, and visualization utilities.
 
 > **Scope of speed estimates:** Pitch speed is calculated from detected flight time and an assumed effective pitch distance. Release and plate speeds use a simple drag approximation; they are estimates, not radar or Statcast measurements.
 
@@ -21,7 +21,7 @@ A PyTorch and computer-vision pipeline for detecting baseballs in video, extract
 
 ## Highlights
 
-- TrackNet V3 and V5 configurations for baseball tracking, plus V1, V2, and V4 implementations.
+- Acustrike V3 and V5 configurations for baseball tracking, plus V1, V2, and V4 implementations.
 - Frame-preserving predictions with visibility and ball-center coordinates.
 - Pitch flight-time and average/release/plate speed estimates in MPH and km/h.
 - OpenCV utilities for speed HUDs, strike-zone overlays, trajectory visualization, and candidate inspection.
@@ -31,9 +31,9 @@ A PyTorch and computer-vision pipeline for detecting baseballs in video, extract
 
 | Model | Repository implementation | Typical input |
 | --- | --- | --- |
-| TrackNet V3 tracker | `tracknet.models.tracknet_v3.TrackNetV3Tracker` | 8-frame temporal window |
-| TrackNet V5 | `tracknet.models.tracknet_v5.TrackNetV5` | 3-frame temporal window |
-| TrackNet V1, V2, V4 | `tracknet.models` | See model and evaluation configs |
+| Acustrike V3 tracker | `tracknet.models.tracknet_v3.TrackNetV3Tracker` | 8-frame temporal window |
+| Acustrike V5 | `tracknet.models.tracknet_v5.TrackNetV5` | 3-frame temporal window |
+| Acustrike V1, V2, V4 | `tracknet.models` | See model and evaluation configs |
 
 The baseball V5 configuration is `configs/train_v5_baseball.yaml`; the V3 tracker configuration is `configs/train_v3_tracker.yaml`. Check the selected config before starting a run: it defines the data splits, output location, model settings, and training schedule.
 
@@ -72,7 +72,7 @@ checkpoints/                     Downloaded .pt model checkpoints (ignored by Gi
 outputs/train/                   Local training runs and checkpoints (ignored by Git)
 outputs/predict/                 Prediction CSVs and rendered MP4s (ignored by Git)
 scripts/                         Baseball speed, overlay, and data utilities
-tracknet/                        TrackNet models, data pipeline, training, and inference
+tracknet/                        Acustrike models, data pipeline, training, and inference
 model_results/                   Tracked training summaries and evaluation reports
 tests/                           Synthetic tests
 ```
@@ -182,7 +182,7 @@ Checkpoints produced by this project are dictionaries containing metadata and a 
 from pathlib import Path
 import torch
 
-path = Path("checkpoints/TrackNet_best.pt")
+path = Path("checkpoints/Acustrike_best.pt")
 checkpoint = torch.load(path, map_location="cpu", weights_only=True)
 
 print("Checkpoint type:", type(checkpoint).__name__)
