@@ -9,6 +9,7 @@ Acustrike is a PyTorch and computer-vision pipeline for detecting baseballs in v
 - [Highlights](#highlights)
 - [Model support](#model-support)
 - [Download checkpoints and videos](#download-checkpoints-and-videos)
+- [Preview finalized outputs](#preview-finalized-outputs)
 - [Install](#install)
 - [Repository layout](#repository-layout)
 - [Prepare data](#prepare-data)
@@ -45,6 +46,10 @@ Download the shared files from the Drive folders:
 - **MP4 videos and rendered outputs** — [Open the video outputs folder](https://drive.google.com/drive/folders/1WgbhP5SX_CiTp75rGvHOqpxshvckBKkW?usp=sharing). Download input clips or view the shared rendered MP4 files.
 
 Keep downloaded data and model weights local; large media and `.pt` files are excluded from Git. Inference configs need the exact local video and checkpoint paths.
+
+## Preview finalized outputs
+
+Before installing dependencies or running the pipeline, you can review the [finalized MP4 outputs](https://drive.google.com/drive/folders/1WgbhP5SX_CiTp75rGvHOqpxshvckBKkW?usp=sharing). This folder contains the completed video outputs from project runs, so you can see the results the pipeline produces before setting up the environment.
 
 ## Install
 
